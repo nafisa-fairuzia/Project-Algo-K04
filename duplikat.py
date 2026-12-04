@@ -46,10 +46,17 @@ def tampil_menu(peran):
 # Tugas: Habibi (Autentikasi login multi-role admin dan petugas)
 def login():
     kesempatan = 3
+    akun_petugas = {
+        "petugas": "111111",
+        "habibi": "111111",
+        "gala": "222222",
+        "nafisa": "333333",
+        "abizar": "444444"
+    }
     while kesempatan > 0:
         print("\n--- Silakan Login (Sisa Kesempatan:", kesempatan, ") ---")
-        username = input("Username : ")
-        password = input("Password : ")
+        username = input("Username : ").strip().lower()
+        password = input("Password : ").strip()
  
         if password.isdigit() == False:
             print("Password harus angka.")
@@ -58,8 +65,8 @@ def login():
         elif username == "admin" and password == "123456":
             print("\nLogin berhasil. Selamat datang, admin.")
             return "admin"
-        elif username == "petugas" and password == "111111":
-            print("\nLogin berhasil. Selamat datang, petugas.")
+        elif username in akun_petugas and password == akun_petugas[username]:
+            print("\nLogin berhasil. Selamat datang,", username + ".")
             return "petugas"
         else:
             kesempatan = kesempatan - 1
