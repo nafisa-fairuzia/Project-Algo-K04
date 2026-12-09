@@ -1,15 +1,11 @@
-Nama,Jenis,Berat,Poin,Rupiah,Petugas
-Andi,Kardus,4,40,10000,petugas
-Andi,Kaleng/Logam,2,20,10000,petugas
-Budi,Plastik,5,50,15000,petugas
-Budi,Kertas,6,60,12000,petugas
-Deri,Kardus,1,10,2500,petugas
-Dewi,Kaleng/Logam,3,30,15000,petugas
-Dewi,Kardus,9,90,22500,petugas
-Dian,Kertas,9,90,18000,petugas
-nana,Plastik,2,20,6000,petugas
-Rizky,Botol Kaca,10,100,10000,petugas
-Rizky,Plastik,12,120,36000,petugas
-Siti,Kertas,8,80,16000,petugas
-Siti,Plastik,7,70,21000,petugas
-deri,Kertas,9,90,18000,petugas
+Nama,Jenis,Berat,Poin,Rupiah
+Budi,Plastik,5,50,15000
+Siti,Kertas,8,80,16000
+Andi,Kardus,4,40,10000
+Dewi,Kaleng/Logam,3,30,15000
+Rizky,Botol Kaca,10,100,10000
+Budi,Kertas,6,60,12000
+Siti,Plastik,7,70,21000
+Andi,Kaleng/Logam,2,20,10000
+Dewi,Kardus,9,90,22500
+Rizky,Plastik,12,120,36000
