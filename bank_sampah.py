@@ -1,6 +1,7 @@
 import pandas as pd
  
 
+# Tugas: Abizar (Tampilan banner awal)
 def banner_selamat_datang():
     print("╔══════════════════════════════════════════════════════╗")
     print("║                        REVALORA                      ║")
@@ -10,6 +11,7 @@ def banner_selamat_datang():
     print("╚══════════════════════════════════════════════════════╝")
  
 
+# Tugas: Abizar (Menu utama dinamis admin dan petugas)
 def tampil_menu(peran):
     if peran == "admin":
         print("\nRole Aktif: ADMINISTRATOR")
@@ -42,6 +44,7 @@ def tampil_menu(peran):
     print("---------------------------------------------")
  
 
+# Tugas: Habibi (Autentikasi login multi-role admin dan petugas)
 def login():
     kesempatan = 3
     akun_petugas = {
@@ -75,6 +78,7 @@ def login():
  
  
 
+# Tugas: Habibi (Basis data CSV: muat harga sampah)
 def muat_harga():
     try:
         df = pd.read_csv("harga_sampah.csv")
@@ -96,6 +100,7 @@ def muat_harga():
  
  
 
+# Tugas: Habibi (Basis data CSV: muat sembako gudang)
 def muat_sembako():
     try:
         df = pd.read_csv("sembako.csv")
@@ -119,12 +124,14 @@ def muat_sembako():
  
  
 
+# Tugas: Habibi (Basis data CSV: simpan stok sembako)
 def simpan_sembako(sembako):
     df = pd.DataFrame(sembako, columns=["Nama", "Poin", "Stok"])
     df.to_csv("sembako.csv", index=False)
  
  
 
+# Tugas: Habibi (Basis data CSV: muat data setoran)
 def muat_data():
     try:
         data = pd.read_csv("bank_sampah.csv")
@@ -148,6 +155,7 @@ def muat_data():
  
  
 
+# Tugas: Habibi (Basis data CSV: muat riwayat pembayaran nasabah)
 def muat_bayar():
     try:
         data_bayar = pd.read_csv("pembayaran.csv")
@@ -164,6 +172,7 @@ def muat_bayar():
  
  
 
+# Tugas: Habibi (Basis data CSV: muat riwayat penukaran poin)
 def muat_tukar():
     try:
         data_tukar = pd.read_csv("penukaran.csv")
@@ -179,6 +188,7 @@ def muat_tukar():
     return data_tukar
  
 
+# Tugas: Abizar (Format tampilan cetak tabel setoran)
 def tampilkan_tabel(kolom, baris_data):
     lebar_kolom = []
     for i in range(len(kolom)):
@@ -207,14 +217,17 @@ def tampilkan_tabel(kolom, baris_data):
     print(garis)
  
  
+# Tugas: Nafisa (Format rupiah)
 def format_rupiah(nilai):
     return "Rp" + f"{int(nilai):,}".replace(",", ".")
 
 
+# Tugas: Nafisa (Format berat)
 def format_berat(berat):
     return f"{float(berat):.1f} kg"
 
 
+# Tugas: Abizar (Format tampilan cetak tabel setoran)
 def tampilkan_data(data):
     baris_tabel = []
     for i in range(len(data)):
@@ -227,6 +240,7 @@ def tampilkan_data(data):
  
 
 
+# Tugas: Abizar (Modul tampilkan data setoran)
 def tampilkan(data):
     print("\n-- Data Setoran --")
     if len(data) == 0:
@@ -236,6 +250,7 @@ def tampilkan(data):
  
  
 
+# Tugas: Gala (Tambah data setoran baru & validasi berat)
 def tambah(data, harga):
     print("\nTambah Setoran:")
     nama = input("Nama nasabah : ").strip().title()
@@ -300,6 +315,7 @@ def tambah(data, harga):
  
  
 
+# Tugas: Gala (Ubah data setoran & rekalkulasi tarif)
 def ubah(data, harga, peran):
     print("\nUbah Setoran:")
     if peran != "admin":
@@ -380,6 +396,7 @@ def ubah(data, harga, peran):
  
  
 
+# Tugas: Gala (Hapus data setoran & reset indeks DataFrame)
 def hapus(data, peran):
     print("\nHapus Setoran:")
     if peran != "admin":
@@ -420,6 +437,7 @@ def hapus(data, peran):
  
  
 
+# Tugas: Nafisa (Algoritma Linear Search untuk mencari setoran)
 def cari(data):
     print("\nCari Setoran:")
     kata = input("Masukkan nama nasabah atau jenis sampah: ").strip()
@@ -453,6 +471,7 @@ def cari(data):
  
  
 
+# Tugas: Nafisa (Algoritma Bubble Sort untuk mengurutkan setoran)
 def urutkan(data):
     print("\nUrutkan Setoran:")
     print("1. Berat (terbesar ke terkecil)")
@@ -486,6 +505,7 @@ def urutkan(data):
  
  
 
+# Tugas: Gala (Rekapitulasi saldo setoran per nasabah)
 def laporan(data):
     print("\nLaporan Saldo Nasabah:")
     nama = input("Nama nasabah : ").strip()
@@ -517,6 +537,7 @@ def laporan(data):
  
  
 
+# Tugas: Nafisa (Pencairan dana kasir dan validasi saldo)
 def bayar(data, data_bayar, peran):
     print("\nPembayaran Nasabah:")
     if peran != "admin":
@@ -607,6 +628,7 @@ def bayar(data, data_bayar, peran):
  
  
 
+# Tugas: Nafisa (Penukaran poin reward dengan sembako)
 def tukar_poin(data, data_tukar, sembako):
     print("\nTukar Poin:")
     nama = input("Nama nasabah : ").strip()
@@ -699,6 +721,7 @@ def tukar_poin(data, data_tukar, sembako):
  
  
 
+# Tugas: Abizar (Pencarian riwayat pencairan uang dan penukaran sembako)
 def riwayat_transaksi(data, data_bayar, data_tukar):
     print("\nRiwayat Transaksi Nasabah:")
     nama = input("Nama nasabah : ").strip()
@@ -746,6 +769,7 @@ def riwayat_transaksi(data, data_bayar, data_tukar):
  
  
 
+# Tugas: Habibi (Dashboard statistik global bank sampah)
 def statistik_bank_sampah(data, data_bayar, data_tukar):
     print("\nStatistik Bank Sampah:")
     total_setoran = len(data)
@@ -786,6 +810,7 @@ def statistik_bank_sampah(data, data_bayar, data_tukar):
  
  
 
+# Tugas: Habibi (Manajemen stok gudang dan restok sembako oleh admin)
 def tampilkan_sembako(sembako):
     baris_tabel = []
     for i in range(len(sembako)):
@@ -797,6 +822,7 @@ def tampilkan_sembako(sembako):
     
  
 
+# Tugas: Habibi (Manajemen stok gudang dan restok sembako oleh admin)
 def kelola_sembako(sembako, peran):
     print("\nStok Sembako Gudang:")
     tampilkan_sembako(sembako)
@@ -823,6 +849,7 @@ def kelola_sembako(sembako, peran):
  
  
 
+# Tugas: Abizar (Alur program utama dan navigasi menu)
 if __name__ == "__main__":
     banner_selamat_datang()
     peran = login()
